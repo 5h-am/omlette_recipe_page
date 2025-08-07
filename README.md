@@ -17,7 +17,7 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Screenshot
 
-![Project Screenshot]()
+![Project Screenshot](https://github.com/5h-am/omlette_recipe_page/blob/main/project_screenshot.png?raw=True)
 
 
 ### Links
